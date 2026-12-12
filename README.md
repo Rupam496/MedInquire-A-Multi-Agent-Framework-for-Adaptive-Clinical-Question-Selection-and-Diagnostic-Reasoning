@@ -32,5 +32,5 @@ After installing the required dependencies and configuring the `.env`
 file, run the following command from the project root directory:
 
 ```bash
-python main.py --case-index 0 --strategy ig_gini --turns 2 --no-early-stopping --resume
+python main.py --case-index 0 --strategy ig_gini --turns 2 --resume
 
