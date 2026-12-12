@@ -26,3 +26,11 @@ LLM_MODEL=nvidia/nemotron-3-ultra-550b-a55b:free
 4. Create a new API key.
 5. Replace `your_api_key_here` in the `.env` file with your actual API key.
 
+## Running the Project
+
+After installing the required dependencies and configuring the `.env`
+file, run the following command from the project root directory:
+
+```bash
+python main.py --case-index 0 --strategy ig_gini --turns 2 --no-early-stopping --resume
+
