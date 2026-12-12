@@ -7,11 +7,6 @@ variables for the OpenRouter API.
 
 Create a file named `.env` in the root directory of the project.
 
-You can also create it using the following terminal command:
-
-```bash
-touch .env
-```
 
 ### Step 2: Configure Environment Variables
 
